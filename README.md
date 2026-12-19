@@ -2,6 +2,8 @@
 
 An open-source system that brings real-time, tactile **force-feedback (FFB)** to radio-controlled (RC) models using [ExpressLRS](https://www.expresslrs.org/).
 
+[![Printables Collection](https://shields.io/badge/Printables-3D_Models-FA6831?logo=printables&logoColor=white&style=for-the-badge)](https://www.printables.com/@Risto_5877260/collections/4026070)
+
 ## Motivation
 
 This project was inspired by [Indeterminate Design's force-feedback RC car video](https://www.youtube.com/watch?v=758vn4TrJ9U). At the time of writing, no commercial RC systems offer force-feedback, and the original creator did not release their source code or CAD files—prompting the development of this open-source alternative.
